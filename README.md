@@ -56,6 +56,80 @@ Bitwise Manipulation Encryption started as a browser experiment. It produces a `
     <img src="./assets/divider.svg" width="100%" alt="" />
   </picture>
 
+## ✦ Midnight at the chapel
+
+<img src="./assets/bell-tower.svg" width="100%" alt="guest@chapel:~$ cat invitation.txt — Six bells rang. Only three left an echo." />
+
+**Mini CTF · Easy** — Expand the commands to recover the keeper’s flag. Use the format `CTF{word_word_word}`.
+
+<details>
+<summary><code>$ ls -la</code></summary>
+
+```console
+-rw-r--r--  keeper  invitation.txt
+-rw-r--r--  jester  flag.txt
+-rw-r--r--  keeper  bells.log
+-r--------  keeper  .ritual
+```
+
+</details>
+
+<details>
+<summary><code>$ cat flag.txt</code></summary>
+
+```console
+CTF{first_try}
+```
+
+*The jester bows. Check who owns the file.*
+
+</details>
+
+<details>
+<summary><code>$ cat bells.log</code></summary>
+
+```console
+TIME       BELL    ECHO    WORD
+00:00:04   IV      yes     the
+00:00:01   I       no      trust
+00:00:06   VI      yes     key
+00:00:03   III     no      shiny
+00:00:02   II      yes     hide
+00:00:05   V       no      flag
+```
+
+</details>
+
+<details>
+<summary><code>$ cat .ritual</code></summary>
+
+```console
+Permission denied.
+```
+
+<details>
+<summary><code>$ ask keeper --hint</code></summary>
+
+Read only the rows with an echo, earliest first. Join the words with underscores inside `CTF{...}`.
+
+</details>
+</details>
+
+<details>
+<summary><code>$ verify --reveal</code> · Spoiler</summary>
+
+```console
+[✓] CTF{hide_the_key}
+[+] The chapel door opens.
+[?] One last secret lives in the source.
+```
+
+[Inspect the raw README](https://raw.githubusercontent.com/AnujShriyal/AnujShriyal/main/README.md) and look for the keeper’s note.
+
+</details>
+
+<!-- keeper's note | bonus flag: CTF{the_key_stays_off_the_drive} -->
+
 ## ✦ Beyond the code
 
 - **CTFs** — I won first place at the CHAKRAVYUHA CTF finals in 2025.
