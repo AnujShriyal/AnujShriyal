@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="42" viewBox="0 0 1120 42">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .line {animation: illuminate 6s ease-in-out infinite}
+}
+@keyframes illuminate {
+  0%, 12% {stroke-dashoffset:75;opacity:0}
+  25%, 60% {opacity:1}
+  76%, 100% {stroke-dashoffset:-510;opacity:0}
+}
+</style>
+<path class="line" opacity="0" stroke="#ff3b53" stroke-width="3" stroke-dasharray="75 550" d="M0 21H500M1120 21H620"/>
 <path d="M0 21H500L513 14L526 21L513 28L500 21M1120 21H620L607 14L594 21L607 28L620 21M536 21L560 4L584 21L560 38Z" stroke="#98616c" stroke-width="1.6" fill="none"/>
 <path fill="#da2946" d="M560 0Q561 20 590 21Q561 22 560 42Q559 22 530 21Q559 20 560 0M505 21L513 18L521 21L513 24ZM599 21L607 18L615 21L607 24Z"/>
 </svg>

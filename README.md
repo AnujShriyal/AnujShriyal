@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/rose-window.svg" width="100%" alt="Anuj Shriyal — Cybersecurity and visual design" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rose-window-still.svg" />
+    <img src="./assets/rose-window.svg" width="100%" alt="Anuj Shriyal — Cybersecurity and visual design" />
+  </picture>
 </p>
 
 <p align="center">
@@ -13,23 +16,45 @@ I’m **Anuj**, a final-year computer science student at Lokmanya Tilak College 
 
 I got my start designing YouTube thumbnails. I used to ask, *what makes someone click?* Now I ask the same question when I’m investigating a phishing email.
 
-I’m currently practising incident investigation with Windows event logs, Splunk and Wireshark. I also lead design for my college council and have completed **50+ freelance designs** as [Lord x Design](https://lordxdesign.netlify.app/thumbnails).
+Right now, I’m learning to reconstruct incidents from Windows event logs in Splunk and network captures in Wireshark. I lead design for my college council and have completed **50+ freelance designs** as [Lord x Design](https://lordxdesign.netlify.app/thumbnails).
 
 ## ✦ Selected work
+
+<img align="left" width="48" alt="" src="./assets/vault.svg" />
 
 **SecuroKey** · `ESP32-S3` `ESP-IDF` `USB HID`  
 What if losing a USB drive didn’t mean losing control of your passwords? My prototype stores the encrypted vault on the drive and keeps the key on a separate microcontroller. It took second place at both Bizence ’26 and Venture Verse ’26.
 
+<img align="left" width="48" alt="" src="./assets/share.svg" />
+
 **[ShareMate](https://www.sharemate.live/)** · `React` `Web Crypto` `Cloudflare R2`  
 I built a way to send encrypted files to someone who doesn’t have an account. They enter a one-time code in their browser. The sender sets the expiry and download limit. The interface supports English, Hindi and Marathi.
+
+<img align="left" width="48" alt="" src="./assets/trace.svg" />
 
 **ChainTrace** · `C++17` `FastAPI` `SQLite`  
 I wrote a graph engine to follow transfers from an unknown wallet to a known exchange. Our team, BlazeTech, reached the second round of Smart India Hackathon 2026 with it.
 
+<img align="left" width="48" alt="" src="./assets/quest.svg" />
+
 **[Study Quest](https://github.com/AnujShriyal/Study-Quest)** · `Electron` `JavaScript`  
 A Windows study timer that turns focus sessions into XP and a GitHub-style activity calendar. I made a tiny always-on-top version so I could check the timer without leaving my work.
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<details>
+<summary><strong>Two more experiments · PhishShield &amp; BME</strong></summary>
+
+**PhishShield** · `Python` `Flask` `scikit-learn`  
+I trained a classifier to flag suspicious patterns in email text and URLs. A browser extension and a web app let me inspect a message without opening its links.
+
+**BME** · `JavaScript` `TensorFlow.js`  
+Bitwise Manipulation Encryption started as a browser experiment. It produces a `.bme` file and a separate key. I brought that separation into my SecuroKey prototype.
+
+</details>
+
+<picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/divider-still.svg" />
+    <img src="./assets/divider.svg" width="100%" alt="" />
+  </picture>
 
 ## ✦ Beyond the code
 
