@@ -60,19 +60,17 @@ Bitwise Manipulation Encryption started as a browser experiment. It produces a `
 
 <img src="./assets/bell-tower.svg" width="100%" alt="guest@chapel:~$ cat invitation.txt — Six bells rang. Only three left an echo." />
 
-**Mini CTF · Easy** — Expand the commands to recover the keeper’s flag. Use the format `CTF{word_word_word}`.
+**Mini CTF · Easy** — Tap a command to run it. Find the three bells that echoed and ring them in time order. There are three endings and a bonus flag.
 
 <details>
 <summary><code>$ ls -la</code></summary>
 
 ```console
--rw-r--r--  keeper  invitation.txt
--rw-r--r--  jester  flag.txt
--rw-r--r--  keeper  bells.log
--r--------  keeper  .ritual
+keeper   invitation.txt
+jester   flag.txt
+keeper   bells.log
+keeper   .ritual
 ```
-
-</details>
 
 <details>
 <summary><code>$ cat flag.txt</code></summary>
@@ -81,22 +79,13 @@ Bitwise Manipulation Encryption started as a browser experiment. It produces a `
 CTF{first_try}
 ```
 
-*The jester bows. Check who owns the file.*
+<details>
+<summary><code>$ submit flag.txt</code></summary>
+
+**Ending I · The Fool**  
+The jester hands you a tiny paper crown. Check the file owner next time.
 
 </details>
-
-<details>
-<summary><code>$ cat bells.log</code></summary>
-
-```console
-TIME       BELL    ECHO    WORD
-00:00:04   IV      yes     the
-00:00:01   I       no      trust
-00:00:06   VI      yes     key
-00:00:03   III     no      shiny
-00:00:02   II      yes     hide
-00:00:05   V       no      flag
-```
 
 </details>
 
@@ -104,27 +93,87 @@ TIME       BELL    ECHO    WORD
 <summary><code>$ cat .ritual</code></summary>
 
 ```console
-Permission denied.
+Permission denied. A raven is sitting on it.
 ```
 
 <details>
-<summary><code>$ ask keeper --hint</code></summary>
+<summary><code>$ pet raven</code></summary>
 
-Read only the rows with an echo, earliest first. Join the words with underscores inside `CTF{...}`.
+The raven moves exactly one inch. You can now read the margin.
+
+*Ignore silent bells. The first ring comes two seconds after midnight.*
 
 </details>
+
+</details>
+
 </details>
 
 <details>
-<summary><code>$ verify --reveal</code> · Spoiler</summary>
+<summary><code>$ cat bells.log</code></summary>
+
+
+
+<details>
+<summary><code>$ ring IV II VI</code></summary>
+
+**Ending II · The Night Shift**  
+Right bells, wrong order. The clock rolls back to 23:59. Sort by time and try again.
+
+</details>
+
+<details>
+<summary><code>$ ring II IV VI</code></summary>
+
+<img src="./assets/keepers-key.svg" width="100%" alt="Keeper’s key unlocked. Guest promoted to keeper." />
+
+**Ending III · The Keeper**  
+The words on the three echoes fit together. The chapel door opens.
 
 ```console
-[✓] CTF{hide_the_key}
-[+] The chapel door opens.
-[?] One last secret lives in the source.
+[+] CTF{hide_the_key}\n[?] One more secret lives in the source.
 ```
 
 [Inspect the raw README](https://raw.githubusercontent.com/AnujShriyal/AnujShriyal/main/README.md) and look for the keeper’s note.
+
+</details>
+
+<details>
+<summary><code>$ ring I III V</code></summary>
+
+```console
+…
+```
+
+You’ve played a flawless rendition of silence. Check the ECHO column.
+
+</details>
+
+</details>
+
+<details>
+<summary><code>$ whoami</code></summary>
+
+```console
+guest@chapel\nRole: midnight intern\nSalary: one candle per shift
+```
+
+<details>
+<summary><code>$ sudo whoami</code></summary>
+
+```console
+This incident will be reported to the raven.
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><code>$ fortune</code></summary>
+
+“Your code will work on the first try.”  
+*The fortune machine was last calibrated in 1348.*
 
 </details>
 
