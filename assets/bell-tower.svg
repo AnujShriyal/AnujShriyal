@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200">
+<title>Midnight at the chapel. Recover the bell keeper’s flag.</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace;font-size:22px;fill:#f2e8e6}
+@media(prefers-reduced-motion:no-preference){
+#typing{animation:write 1.6s steps(18,end) .2s backwards}
+#reply{animation:appear .2s 1.85s backwards}
+#prompt{animation:appear .2s 2.2s backwards}
+#cursor{animation:blink .8s steps(2,end) 2.4s 3}
+}
+@keyframes write{from{width:0}to{width:239px}}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+</style>
+<defs><clipPath id="mask"><rect id="typing" x="256" y="60" width="239" height="40"/></clipPath>
+<linearGradient id="bg"><stop stop-color="#0a090e"/><stop offset="1" stop-color="#210e17"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="198" rx="11" fill="url(#bg)" stroke="#86505b" stroke-width="2"/>
+<path d="M1 46H899" stroke="#653643"/>
+<g fill="#df3047"><circle cx="28" cy="24" r="6"/><circle cx="49" cy="24" r="6" opacity=".6"/><circle cx="70" cy="24" r="6" opacity=".3"/></g>
+<text x="450" y="31" text-anchor="middle" style="font-size:18px;letter-spacing:3px;fill:#d7baba">THE BELL TOWER</text>
+<text x="872" y="31" text-anchor="end" style="font-size:17px;fill:#eb8b9b">00:00</text>
+<text x="26" y="88" style="fill:#ff657b">guest@chapel:~$</text>
+<text x="256" y="88" clip-path="url(#mask)">cat invitation.txt</text>
+<text id="reply" x="26" y="127">Six bells rang. Only three left an echo.</text>
+<g id="prompt"><text x="26" y="169" style="fill:#ff657b">guest@chapel:~$</text><rect id="cursor" x="256" y="149" width="12" height="24" fill="#e7d7cc"/></g>
+<g transform="translate(793 118)" fill="none" stroke="#aa6973" stroke-width="2">
+<path d="M-55 61V5Q-55-43 0-62Q55-43 55 5V61M-48 61V5Q-48-36 0-54Q48-36 48 5V61"/>
+<path stroke="#e1cebf" stroke-width="3" d="M-30 19Q-20 10-20-6A20 20 0 0 1 20-6Q20 10 30 19ZM-7 20a7 7 0 0 0 14 0M0-26v-8"/>
+<path fill="#ef344a" stroke="none" d="M0-17Q1-5 10-4Q1-3 0 9Q-1-3-10-4Q-1-5 0-17"/>
+</g></svg>
