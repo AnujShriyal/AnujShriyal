@@ -201,6 +201,5 @@ This incident will be reported to the raven.
   <br />
   <strong>Open to cybersecurity internships and freelance design work.</strong><br />
   <a href="mailto:shriyalanuj@gmail.com">shriyalanuj@gmail.com</a> &nbsp; ✦ &nbsp;
-  <a href="https://www.instagram.com/anuj_98_s/">Instagram</a> &nbsp; ✦ &nbsp;
   <a href="https://discord.com/users/724983481251135589">Discord</a>
 </p>
