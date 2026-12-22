@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rose-window-still.svg" />
-    <img src="./assets/rose-window.svg" width="100%" alt="Anuj Shriyal — Cybersecurity and visual design" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/arlecchino-still.svg" />
+    <img src="./assets/arlecchino.svg" width="100%" alt="Anuj Shriyal — Cybersecurity and visual design" />
   </picture>
 </p>
 
@@ -203,3 +203,16 @@ This incident will be reported to the raven.
   <a href="mailto:shriyalanuj@gmail.com">shriyalanuj@gmail.com</a> &nbsp; ✦ &nbsp;
   <a href="https://discord.com/users/724983481251135589">Discord</a>
 </p>
+
+
+<details>
+<summary>Original spinning rose window</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rose-window-still.svg" />
+    <img src="./assets/rose-window.svg" width="100%" alt="Anuj Shriyal — Cybersecurity and visual design" />
+  </picture>
+</p>
+
+</details>
