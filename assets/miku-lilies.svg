@@ -2,7 +2,6 @@
 <title>Miku among red spider lilies</title>
 <style>
 @media (prefers-reduced-motion:no-preference){
-.camera{transform-origin:920px 297px;animation:near 8.74s ease-in-out infinite}
 .left{transform-origin:780px 85px;animation:sway 4.37s ease-in-out infinite}
 .right{transform-origin:1097px 110px;animation:sway 4.37s -1.35s ease-in-out infinite reverse}
 .ember{animation:glow 4.37s ease-in-out infinite}
@@ -10,7 +9,6 @@
 .turn{animation:tumble 3.1s ease-in-out infinite}
 .beam{animation:mist 8.74s ease-in-out infinite}
 }
-@keyframes near{0%,25%,100%{transform:scale(1)}57%,77%{transform:scale(1.075)}}
 @keyframes sway{0%,100%{transform:rotate(-1.15deg) skewX(.3deg)}50%{transform:rotate(1.45deg) skewX(-.5deg)}}
 @keyframes glow{0%,100%{opacity:.2}48%{opacity:.92}64%{opacity:.55}71%{opacity:.75}}
 @keyframes mist{0%,100%{opacity:.14}60%{opacity:.62;transform:translateX(-48px)}}
