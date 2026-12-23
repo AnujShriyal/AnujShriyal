@@ -18,6 +18,10 @@ I got my start designing YouTube thumbnails. I used to ask, *what makes someone 
 
 Right now, I’m learning to reconstruct incidents from Windows event logs in Splunk and network captures in Wireshark. I lead design for my college council and have completed **50+ freelance designs** as [Lord x Design](https://lordxdesign.netlify.app/thumbnails).
 
+<p align="center">
+  <img src="./assets/miku-lilies.svg" width="100%" alt="Hatsune Miku in grayscale ASCII art surrounded by red spider lilies" />
+</p>
+
 ## ✦ Selected work
 
 <img align="left" width="48" alt="" src="./assets/vault.svg" />
