@@ -1,0 +1,29 @@
+name: TryHackMe calendar
+on:
+  workflow_dispatch:
+  schedule:
+    # Sunday at 9:15 PM India Standard Time (15:45 UTC)
+    - cron: '45 15 * * 0'
+
+permissions:
+  contents: write
+
+concurrency: tryhackme-calendar
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read SkyLyn's public activity
+        run: node scripts/tryhackme.mjs
+      - name: Publish changed calendar
+        run: |
+          git add assets/tryhackme.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh weekly TryHackMe activity and top percentage" -- assets/tryhackme.svg
+          git pull --rebase origin main
+          git push origin HEAD:main
