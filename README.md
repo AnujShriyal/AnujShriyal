@@ -60,6 +60,12 @@ Bitwise Manipulation Encryption started as a browser experiment. It produces a `
     <img src="./assets/divider.svg" width="100%" alt="" />
   </picture>
 
+## ✦ TryHackMe activity
+
+<a href="https://tryhackme.com/p/SkyLyn">
+  <img src="./assets/tryhackme.svg" width="100%" alt="SkyLyn’s daily TryHackMe activity over the last 365 days" />
+</a>
+
 ## ✦ Midnight at the chapel
 
 <img src="./assets/bell-tower.svg" width="100%" alt="guest@chapel:~$ cat invitation.txt — Six bells rang. Only three left an echo." />
