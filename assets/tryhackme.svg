@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 246" width="940" height="246">
-<title>SkyLyn on TryHackMe · 58 active days in the last 365 days</title>
+<title>SkyLyn on TryHackMe · Top 9% · 58 active days in the last 365 days</title>
 <rect x=".5" y=".5" width="939" height="245" rx="14" fill="#100d13" stroke="#48313b"/>
 <g font-family="Arial,sans-serif" font-size="14" fill="#cdbfc7">
 <path fill="#ff4964" d="M34 15Q36 30 46 32Q36 34 34 49Q32 34 22 32Q32 30 34 15"/>
 <text x="56" y="39" font-size="22" font-weight="bold" fill="#fff3f3">58 active days</text>
+<rect x="246" y="16" width="106" height="32" rx="16" fill="#461725" stroke="#93243f"/>
+<text x="299" y="38" text-anchor="middle" font-weight="bold" font-size="17" fill="#ffa4ae">Top 9%</text>
 <text x="914" y="38" text-anchor="end" font-size="17" fill="#ff93a1">TryHackMe  /  SkyLyn</text>
 <text x="23" y="114">Mon</text><text x="23" y="146">Wed</text><text x="23" y="178">Fri</text>
 <g><title>2025-12-28 · 0</title><rect x="70" y="86" width="13" height="13" rx="2.6" fill="#29232c"/></g>
