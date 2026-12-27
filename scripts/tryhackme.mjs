@@ -1,6 +1,6 @@
 import { writeFile } from 'node:fs/promises'
 
-function draw(today, counts) {
+function draw(today, counts, top) {
   const colors = ['#29232c','#792138','#bd2544','#f0475d','#ff9c93']
   const months = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
   const days = Array.from({length:365}, (_,i) => new Date(Date.parse(today) + (i-364)*86400000))
@@ -26,11 +26,13 @@ function draw(today, counts) {
     return `${month}<g><title>${iso(day)} · ${n}</title>${square(x,y,levels(n))}</g>`
   })
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 246" width="940" height="246">
-<title>SkyLyn on TryHackMe · ${total} active days in the last 365 days</title>
+<title>SkyLyn on TryHackMe · Top ${top}% · ${total} active days in the last 365 days</title>
 <rect x=".5" y=".5" width="939" height="245" rx="14" fill="#100d13" stroke="#48313b"/>
 <g font-family="Arial,sans-serif" font-size="14" fill="#cdbfc7">
 <path fill="#ff4964" d="M34 15Q36 30 46 32Q36 34 34 49Q32 34 22 32Q32 30 34 15"/>
 <text x="56" y="39" font-size="22" font-weight="bold" fill="#fff3f3">${total} active days</text>
+<rect x="246" y="16" width="106" height="32" rx="16" fill="#461725" stroke="#93243f"/>
+<text x="299" y="38" text-anchor="middle" font-weight="bold" font-size="17" fill="#ffa4ae">Top ${top}%</text>
 <text x="914" y="38" text-anchor="end" font-size="17" fill="#ff93a1">TryHackMe  /  SkyLyn</text>
 <text x="23" y="114">Mon</text><text x="23" y="146">Wed</text><text x="23" y="178">Fri</text>
 ${cells.join('\n')}
@@ -42,6 +44,15 @@ ${cells.join('\n')}
 
 const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Kolkata' }).format(new Date())
 const first = new Date(Date.parse(today) - 364*86400000).getUTCFullYear()
+const profile = await fetch('https://tryhackme.com/api/v2/public-profile?username=SkyLyn', {
+  signal: AbortSignal.timeout(20000), headers: {Accept:'application/json'}
+})
+if (!profile.ok) throw Error('TryHackMe profile HTTP ' + profile.status)
+const {data, status: profileStatus} = await profile.json()
+const top = data?.topPercentage
+if (profileStatus !== 'success' || !Number.isFinite(top) || top < 0 || top > 100)
+  throw Error('Invalid TryHackMe percentile')
+
 const counts = {}
 for (let year=first; year<=Number(today.slice(0,4)); year++) {
   const url = 'https://tryhackme.com/api/v2/public-profile/yearly-activity?username=SkyLyn&year=' + year
@@ -56,4 +67,4 @@ for (let year=first; year<=Number(today.slice(0,4)); year++) {
     counts[date] = count
   }
 }
-await writeFile('assets/tryhackme.svg', draw(today, counts))
+await writeFile('assets/tryhackme.svg', draw(today, counts, top))
